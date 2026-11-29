@@ -2,7 +2,7 @@
 name = "mlautograd"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.100.0"
 license = "MIT OR Apache-2.0"
 authors = ["sweengineeringlabs <engineers@swelabs.io>"]
 description = "Automatic differentiation engine — gradient tape, backward ops, buffer pool"
