@@ -18,7 +18,7 @@ name = "basic_autograd"
 path = "examples/basic_autograd.rs"
 
 [dependencies]
-swe-ml-tensor = { package = "llmtensor", git = "https://github.com/sweengineeringlabs/llmtensor", rev = "3f2fb98" }
+swe-ml-tensor = { package = "llmtensor", path = "../llmtensor" }
 thiserror = "2"
 
 [lints.clippy]
